@@ -22,7 +22,7 @@
     "isAiGenerated": false
    }
   },
-  "queued": false
+  "queued": "skipped: YouTube max 2 posts/day (Sun already has noon + 7:30)"
  },
  {
   "prio": 1,
@@ -46,7 +46,7 @@
     "isAiGenerated": true
    }
   },
-  "queued": false
+  "queued": true
  },
  {
   "prio": 1,
@@ -69,12 +69,12 @@
     "isAiGenerated": true
    }
   },
-  "queued": false
+  "queued": true
  },
  {
   "prio": 1,
   "channelId": "6aa73dc5ea19ca0bde3a2cfc",
-  "dueAt": "2026-11-30T19:30:00-05:00",
+  "dueAt": "2026-12-06T19:30:00-05:00",
   "text": "Stop scrolling and put your phone to good use 📱 Scan your fridge or your receipt, and FridgeSmart gives you international recipes based on what you already have. No guessing, less frustration.\n\n🌐: https://fridgesmartapp.com\n\n📱: https://apps.apple.com/app/id6755790933\n\n🤖: https://play.google.com/store/apps/details?id=com.minafakhri.fridgesmart\n\n#FoodWaste #MealIdeas #ChefLumi #FridgeSmart #Shorts",
   "assets": [
    {
@@ -94,7 +94,8 @@
     "isAiGenerated": true
    }
   },
-  "queued": false
+  "queued": true,
+  "note": "moved from Mon Nov 30: YouTube 2/day limit (noon + LAST DAY)"
  },
  {
   "prio": 2,
